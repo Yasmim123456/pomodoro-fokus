@@ -8,12 +8,12 @@ const botoes = document.querySelectorAll('.app__card-button');
 const startPauseBt = document.querySelector('#start-pause');
 const musicaFocoInput = document.querySelector('#alternar-musica');
 const iniciarOuPausarBt = document.querySelector('#start-pause span');
-const iconeBt = document.querySelector('.app__card-primary-butto-icon');
+const iconeBt = document.querySelector('.app__card-primary-button-icon');
 const tempoNaTela = document.querySelector('#timer');
 
-const musica = new Audio('/sons/luna-rise-part-one.mp3');
+const musica = new Audio('sons/luna-rise-part-one.mp3');
 musica.loop = true;
-const musicaTempoZero = new Audio('/sons/beep.mp3');
+const musicaTempoZero = new Audio('sons/beep.mp3');
 const musicaPlay = new Audio('sons/play.wav');
 const musicaPause = new Audio('sons/pause.mp3');
 
@@ -52,7 +52,7 @@ function alterarContexto(contexto) {
         contexto.classList.remove('active');
     });
     html.setAttribute('data-contexto', contexto);
-    banner.setAttribute('src', `/imagens/${contexto}.png`);
+    banner.setAttribute('src', `imagens/${contexto}.png`);
     switch(contexto) {
         case "foco":
             titulo.innerHTML =`Otimize sua produtividade,<br>
@@ -96,13 +96,13 @@ function iniciarOuPausar() {
     musicaPlay.play();
     intervaloId = setInterval(contagemRegressiva, 1000);
     iniciarOuPausarBt.textContent = "Pausar";
-    iconeBt.src = "/imagens/pause.png";
+    iconeBt.src = "imagens/pause.png";
 }
 
 function zerar() {
     clearInterval(intervaloId);
     iniciarOuPausarBt.textContent = "Começar";
-    iconeBt.src = "/imagens/play_arrow.png";
+    iconeBt.src = "imagens/play_arrow.png";
     intervaloId = null;
 }
 

@@ -27,6 +27,9 @@ A cada sessão, você pode alternar entre períodos de **foco**, **descanso curt
   <img src="imagens/Foco.gif" alt="Demonstração da aplicação Fokus" width="600"/>
 </p>  
 
+## 🌐 Acesse o Projeto
+
+🔗 **[Clique aqui para ver no GitHub Pages](https://yasmim123456.github.io/pomodoro-fokus/)**
 
 ## 🛠️ Tecnologias Utilizadas  
 
